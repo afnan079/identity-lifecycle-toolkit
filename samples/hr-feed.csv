@@ -1,0 +1,9 @@
+EmployeeId,GivenName,Surname,Department,Title,Status
+1001,Dana,Whitfield,Finance,Accountant,Active
+1002,Marcus,Oyelaran,Finance,Financial Analyst,Active
+1003,Priya,Raman,HR,HR Generalist,Terminated
+1004,Leo,Castellano,Marketing,Content Specialist,Active
+1005,Grace,Lindqvist,IT,Systems Administrator,Active
+1006,Tomas,Beck,Marketing,Designer,Active
+1008,José,Núñez,IT,Help Desk Technician,Active
+1009,Daniel,Whitfield,Finance,Accounts Payable Clerk,Active

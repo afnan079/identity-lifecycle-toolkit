@@ -1,0 +1,9 @@
+[
+  {"EmployeeId":"1001","SamAccountName":"dwhitfield","Enabled":true,"Department":"Finance","Title":"Accountant","Groups":["GG-AllStaff","GG-VPN-Users","GG-Finance-RW","GG-ERP-Users"]},
+  {"EmployeeId":"1002","SamAccountName":"moyelaran","Enabled":true,"Department":"Marketing","Title":"Marketing Analyst","Groups":["GG-AllStaff","GG-VPN-Users","GG-Marketing-RW","GG-Project-Atlas"]},
+  {"EmployeeId":"1003","SamAccountName":"praman","Enabled":true,"Department":"HR","Title":"HR Generalist","Groups":["GG-AllStaff","GG-VPN-Users","GG-HR-RW"]},
+  {"EmployeeId":"1004","SamAccountName":"lcastellano","Enabled":true,"Department":"Marketing","Title":"Content Specialist","Groups":["GG-AllStaff","GG-VPN-Users","GG-Marketing-RW","GG-Finance-RW"]},
+  {"EmployeeId":"1005","SamAccountName":"glindqvist","Enabled":true,"Department":"IT","Title":"Systems Administrator","Groups":["GG-AllStaff","GG-VPN-Users","GG-IT-Tools","GG-Helpdesk-PwdReset"]},
+  {"EmployeeId":"1006","SamAccountName":"tbeck","Enabled":false,"Department":"Marketing","Title":"Designer","Groups":["GG-AllStaff"]},
+  {"EmployeeId":"1007","SamAccountName":"rmoss","Enabled":true,"Department":"HR","Title":"Contractor","Groups":["GG-AllStaff"]}
+]

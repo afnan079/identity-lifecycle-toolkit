@@ -1,0 +1,11 @@
+{
+  "UpnSuffix": "lab.local",
+  "DisabledOU": "OU=Disabled,OU=Staff,DC=lab,DC=local",
+  "BaselineGroups": ["GG-AllStaff", "GG-VPN-Users"],
+  "Departments": {
+    "Finance":   { "OU": "OU=Finance,OU=Staff,DC=lab,DC=local",   "Groups": ["GG-Finance-RW", "GG-ERP-Users"] },
+    "HR":        { "OU": "OU=HR,OU=Staff,DC=lab,DC=local",        "Groups": ["GG-HR-RW"] },
+    "Marketing": { "OU": "OU=Marketing,OU=Staff,DC=lab,DC=local", "Groups": ["GG-Marketing-RW"] },
+    "IT":        { "OU": "OU=IT,OU=Staff,DC=lab,DC=local",        "Groups": ["GG-IT-Tools", "GG-Helpdesk-PwdReset"] }
+  }
+}
